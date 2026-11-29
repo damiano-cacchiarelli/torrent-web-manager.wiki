@@ -1,7 +1,5 @@
 # Torrent Web Manager wiki
 
-Welcome to the torrent-web-manager wiki!
-
 Torrent Web Manager is a web dashboard for managing torrents through official client APIs. This wiki specifies the expected behavior for one configured qBittorrent instance.
 
 ## Contents
